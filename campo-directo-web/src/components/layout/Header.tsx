@@ -209,7 +209,7 @@ export function Header() {
               </Link>
               <Link
                 to="/auth/registro"
-                className="px-4 py-2 text-sm font-semibold text-white bg-[#3b7a2e] hover:bg-[#226117] rounded-full transition-colors shadow-sm"
+                className="hidden sm:block px-4 py-2 text-sm font-semibold text-white bg-[#3b7a2e] hover:bg-[#226117] rounded-full transition-colors shadow-sm"
               >
                 {NAV_LABELS.register}
               </Link>

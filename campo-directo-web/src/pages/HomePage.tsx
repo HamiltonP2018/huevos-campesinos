@@ -33,37 +33,37 @@ export default function HomePage() {
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#1b1c1a]/80 via-[#1b1c1a]/60 to-[#1b1c1a]/30" />
         </div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-16">
+        <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-6 py-10 md:py-16">
           <div className="max-w-xl">
-            <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#3b7a2e]/20 border border-[#3b7a2e]/40 text-[#93d87f] rounded-full text-xs font-semibold mb-6">
+            <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#3b7a2e]/20 border border-[#3b7a2e]/40 text-[#93d87f] rounded-full text-xs font-semibold mb-5">
               <MapPin size={12} />
               Productores del Cauca
             </span>
-            <h1 className="font-display font-bold text-4xl md:text-5xl text-white leading-tight mb-4">
+            <h1 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl text-white leading-tight mb-3 md:mb-4">
               {HOME_LABELS.heroTitle}
             </h1>
-            <p className="text-[#c1c9b9] text-lg mb-8 leading-relaxed">
+            <p className="text-[#c1c9b9] text-sm md:text-lg mb-6 md:mb-8 leading-relaxed">
               {HOME_LABELS.heroSubtitle}
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <Link
                 to="/productos"
-                className="flex items-center justify-center gap-2 px-6 py-3.5 bg-[#f2b705] hover:bg-[#ffdf9d] text-[#1b1c1a] font-bold rounded-full transition-all shadow-lg shadow-[#f2b705]/30"
+                className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 py-3.5 bg-[#f2b705] hover:bg-[#ffdf9d] text-[#1b1c1a] font-bold rounded-full transition-all shadow-lg shadow-[#f2b705]/30"
               >
                 {HOME_LABELS.heroCta}
               </Link>
               <Link
                 to="/auth/registro"
-                className="flex items-center justify-center gap-2 px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-full border border-white/30 transition-all backdrop-blur-sm"
+                className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-full border border-white/30 transition-all"
               >
                 {HOME_LABELS.heroCtaProducer}
                 <ArrowRight size={16} />
               </Link>
             </div>
-            <div className="flex items-center gap-6 mt-8 text-sm text-[#c1c9b9]">
-              <span className="flex items-center gap-1.5"><span className="font-bold text-white">+50</span> productores</span>
-              <span className="flex items-center gap-1.5"><span className="font-bold text-white">8</span> municipios</span>
-              <span className="flex items-center gap-1.5"><span className="font-bold text-white">4.8★</span> calificación</span>
+            <div className="flex items-center flex-wrap gap-x-4 gap-y-2 mt-6 md:mt-8 text-xs md:text-sm text-[#c1c9b9]">
+              <span className="flex items-center gap-1.5 whitespace-nowrap"><span className="font-bold text-white">+50</span> productores</span>
+              <span className="flex items-center gap-1.5 whitespace-nowrap"><span className="font-bold text-white">8</span> municipios</span>
+              <span className="flex items-center gap-1.5 whitespace-nowrap"><span className="font-bold text-white">4.8★</span> calificación</span>
             </div>
           </div>
         </div>
